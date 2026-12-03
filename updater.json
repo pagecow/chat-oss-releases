@@ -1,23 +1,23 @@
 {
-  "version": "1.32.2",
-  "notes": "## v1.32.2 — IDE view: Explorer-only sidebar + editor sizing fix\n\nTwo fixes reported from the v1.32.1 build:\n\n- **The IDE sidebar is the Explorer and nothing else.** The Pinned / Projects chat\n  lists are no longer rendered in IDE view (they return only while a search is\n  running). Project switching lives in the Explorer header. The previous attempt\n  hid the nav with `hidden`, but `display` on `.code-projects` outranks the\n  browser's `[hidden]` rule, so it kept showing.\n- **Selecting a file now fills the editor.** In IDE style the editor has no\n  toolbar, but the base grid still reserved a 36px toolbar row, so Monaco was\n  rendered into a 36px strip at the top and the rest of the column looked empty.\n\nmacOS: universal (x86_64 + arm64), app and DMG both notarized and stapled.\n",
-  "pub_date": "2026-12-03T19:03:42Z",
+  "version": "1.32.3",
+  "notes": "## v1.32.3 — IDE view: conversations in the chat column, files-only editor\n\n### The chat column now lists the project's conversations\nWith the IDE sidebar reduced to the Explorer, the right column answers \"which\nconversation am I in?\" itself. Above the transcript: a search box (titles and,\nfor loaded chats, what was said in them), then the open project's conversations\nas a **five-row window** that scrolls for the rest. Each row carries the same\nstatus dot as the Agent sidebar — three bouncing dots while an agent works,\namber when it is waiting for your reply, green when it finished unread, faint\nwhen idle. The active conversation is always scrolled into view.\n\n### Fixes\n- The chat column starts below the title-bar band: the floating corner cluster\n  was sitting on top of the new search row, and the transcript's first line was\n  clipped.\n- The editor strip is files only — Changes and Kanban live in the top-right\n  corner cluster, exactly as in the Agent view.\n- The Files icon is no longer shown in IDE view (the Explorer is always there).\n- New task is a real SVG plus, so it centres on the same row as the neighbouring\n  icons.\n- Collapsing the left sidebar no longer slides the tab strip under the title-bar\n  controls.\n\nmacOS: universal (x86_64 + arm64), app and DMG both notarized and stapled.\n",
+  "pub_date": "2026-12-03T20:03:48Z",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRSC9rOFJOVXE4T1ZCck4zOGpreWIzd28wVDIvcEpkd1NncWpQOW9xZUxNeW5ma0xzWFl6cUJRa3hoZlNlQkJWbHdUNEthWjdiQ29VS2laWEw0OSttTHpYZy9Bb2hvMXdVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MzIwNzQ4CWZpbGU6Q2hhdE9TUy5hcHAudGFyLmd6CnNpMHNDbmhOaVpjL1BTVTlSYUlkQVlzLysybHNJWkp3T3JrK01BZnJrdUF0SGI2aTZyVGJpS3dpZU9neFJsNWE1WTZndkphb3lvQURNUWVrYVliSkRnPT0K",
-      "url": "https://github.com/pagecow/chat-oss-releases/releases/download/v1.32.2/ChatOSS.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRSC9rOFJOVXE4T2U2MHZHejJsS2ZxKzhEMHF2aHYyY3ozZ0dwNG9FY2dtTDBsNnROM3BqU3RRcU1va2dWSlY4T2kwUHBVaDYzK2ZIcG5CMi82MUZVQ21nemRCdWRHc1FrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MzI2NzA3CWZpbGU6Q2hhdE9TUy5hcHAudGFyLmd6CkJSb0dQNTRaN2k5MWNDZTZrbnQyZUlBeDhGdmZlS2QwUGVQQVlUcDkwbUFYM0VONnZiN0ozd3A4NTk4cFdnYWFSMks2RWEzVUJ2Si9GMGJyS0x6a0FRPT0K",
+      "url": "https://github.com/pagecow/chat-oss-releases/releases/download/v1.32.3/ChatOSS.app.tar.gz"
     },
     "darwin-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRSC9rOFJOVXE4T1ZCck4zOGpreWIzd28wVDIvcEpkd1NncWpQOW9xZUxNeW5ma0xzWFl6cUJRa3hoZlNlQkJWbHdUNEthWjdiQ29VS2laWEw0OSttTHpYZy9Bb2hvMXdVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MzIwNzQ4CWZpbGU6Q2hhdE9TUy5hcHAudGFyLmd6CnNpMHNDbmhOaVpjL1BTVTlSYUlkQVlzLysybHNJWkp3T3JrK01BZnJrdUF0SGI2aTZyVGJpS3dpZU9neFJsNWE1WTZndkphb3lvQURNUWVrYVliSkRnPT0K",
-      "url": "https://github.com/pagecow/chat-oss-releases/releases/download/v1.32.2/ChatOSS.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRSC9rOFJOVXE4T2U2MHZHejJsS2ZxKzhEMHF2aHYyY3ozZ0dwNG9FY2dtTDBsNnROM3BqU3RRcU1va2dWSlY4T2kwUHBVaDYzK2ZIcG5CMi82MUZVQ21nemRCdWRHc1FrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MzI2NzA3CWZpbGU6Q2hhdE9TUy5hcHAudGFyLmd6CkJSb0dQNTRaN2k5MWNDZTZrbnQyZUlBeDhGdmZlS2QwUGVQQVlUcDkwbUFYM0VONnZiN0ozd3A4NTk4cFdnYWFSMks2RWEzVUJ2Si9GMGJyS0x6a0FRPT0K",
+      "url": "https://github.com/pagecow/chat-oss-releases/releases/download/v1.32.3/ChatOSS.app.tar.gz"
     },
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRSC9rOFJOVXE4T1ZzZ3hGeEc1bnF4YVdsbm1oRkpvRFZzUk5vUnhySzN2clJqWlluaDczNTlFRWFUc0FHTW5sZURKS3J4OGFjMGpZQ1FLSnZyc3ZsbUdORWQ5Smx0YkFRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MzIyMDAwCWZpbGU6Q2hhdE9TU18xLjMyLjJfeDY0LXNldHVwLmV4ZQpLc1h4UHNhaFp3VHBVeHVZS2Y2Z0l3WHZ6bjJpQlZVRllSV0hEWjhZR1hycmxDMlhyU3BvdmhwL0NMelk0bE5VQXRTend3UDI4emE1OWpaTnB2UW1EQT09Cg==",
-      "url": "https://github.com/pagecow/chat-oss-releases/releases/download/v1.32.2/ChatOSS_1.32.2_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRSC9rOFJOVXE4T2JZeUp2TlNDRDlsU0lZZUVEZ29kaHFRd3pibGZNNzBLTXZPVnIyOC9QcUswenJCQzdsOGpSRno1M0NTS1JxSkpBYXozRm9naHFJNTgwSmpGWk5saVFNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MzI4MDE3CWZpbGU6Q2hhdE9TU18xLjMyLjNfeDY0LXNldHVwLmV4ZQo3WnBHOUh0NVNmc1hKSzRJT1B4SDRNLzk5SXRlQVRHTW9jMjF1c2hsRWZrZS82R21pUTFlWDdGQ3VwQWpubitJQ1NuZ1hqUUJNTmlCOTJzb2VyMHFEQT09Cg==",
+      "url": "https://github.com/pagecow/chat-oss-releases/releases/download/v1.32.3/ChatOSS_1.32.3_x64-setup.exe"
     },
     "linux-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRSC9rOFJOVXE4T1M5cXpkREU4VEEyN1dDNTdGZ0lHSU91OTJtQjM1Y0xJKytVY0djZkpGSGsrQjFwRUppZEhWU2Y5cGtMNUJobGpiYTZUeHVTYy9TK1Rsd1NyMEh4N2dJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MzIyMjA4CWZpbGU6Q2hhdE9TU18xLjMyLjJfYW1kNjQuQXBwSW1hZ2UKNlR0emtPNEhIcGJyeG1KYi9ERHpJa1dmUnpQVnZ4b3FBOUVyMmxNWFdkbGVobzFjQUpBeWRlSmhpYklaeUVET29EZ1dRbXoxbURldVVhK1UxaHV3QlE9PQo=",
-      "url": "https://github.com/pagecow/chat-oss-releases/releases/download/v1.32.2/ChatOSS_1.32.2_amd64.AppImage"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRSC9rOFJOVXE4T1VoYzhpdC91Si9nb2h2cHc4SzRzUS9YNDNwMGo4Z09heHZpVXd6WEk2amEwWGo1T0R6SlhuNVdQaFV2a28vT05RSUVBY1JBR2oxQ0ZmUnZzbVovNVFZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MzI3OTk0CWZpbGU6Q2hhdE9TU18xLjMyLjNfYW1kNjQuQXBwSW1hZ2UKdDQzdmRyWmJzSVJONFltM2wycXZ5T1N3UjkyWVJiNVR2MThUSS9KWUZ2M2M1RS8rWlp2eUlpUXArQVd3U3ZpWXFCdlNLWHNFaCtHUmV4UjhId25LQ1E9PQo=",
+      "url": "https://github.com/pagecow/chat-oss-releases/releases/download/v1.32.3/ChatOSS_1.32.3_amd64.AppImage"
     }
   }
 }
