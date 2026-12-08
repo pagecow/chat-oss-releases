@@ -1,23 +1,23 @@
 {
-  "version": "1.32.11",
+  "version": "1.32.12",
   "notes": "Download the installer for your platform below.\n\n**macOS:** download the signed + notarized universal `ChatOSS_<version>_universal.dmg` — one build that runs natively on both Apple Silicon and Intel Macs — built and uploaded from a developer machine with the Apple Developer ID certificate.\n**Windows:** ChatOSS_*_x64-setup.exe\n**Linux:** ChatOSS_*_amd64.AppImage or .deb",
-  "pub_date": "2026-12-07T21:50:39Z",
+  "pub_date": "2026-12-08T20:53:41Z",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRSC9rOFJOVXE4T2ZoOGdsN28yN0lhbDhMZ0lOVHF6dEYybjFpdW5CbzlVN0twVHRUUnFIU25udVl2bjQzdFgxMThRcEhxQk13Sk5sRXhNcGJJTU5pOEZDS2xWMi83SWc4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2Njc5MjQ4CWZpbGU6Q2hhdE9TUy5hcHAudGFyLmd6CjVQOFhLKzR5TU5wN0RwNEJKOEFPVTB5YnpzVk55NW9JWURWVzJSYXJXaWZNY0cyZ3FQRkhBUnBYdk01dS9iYlNYL05tdjhKSDAzbGZtTW9nYkNpRER3PT0K",
-      "url": "https://github.com/pagecow/chat-oss-releases/releases/download/v1.32.11/ChatOSS.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRSC9rOFJOVXE4T1JoU2crcG8rM2p3elIwOUV6TDVJRzJwdlN3RFMxajB6Y0lEUDJrdGFERkx0Umw3MUViaGszdE1qVzBLTnNEQWxWOFJqeEVxU1VTNE9PTjhtMlNRbHdBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NzQ1MzM0CWZpbGU6Q2hhdE9TUy5hcHAudGFyLmd6ClMrRXNOYXNNOExYQ2FQZUo1SzZ2ZDdkaWM3ZHFaMkFJYkJSSW83S1ZIeVViNmR2ZVF4UmM4YmNrd1BYZ3h0N2szMGd3ZURYdEJQNGhmVFEyK0VReURnPT0K",
+      "url": "https://github.com/pagecow/chat-oss-releases/releases/download/v1.32.12/ChatOSS.app.tar.gz"
     },
     "darwin-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRSC9rOFJOVXE4T2ZoOGdsN28yN0lhbDhMZ0lOVHF6dEYybjFpdW5CbzlVN0twVHRUUnFIU25udVl2bjQzdFgxMThRcEhxQk13Sk5sRXhNcGJJTU5pOEZDS2xWMi83SWc4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2Njc5MjQ4CWZpbGU6Q2hhdE9TUy5hcHAudGFyLmd6CjVQOFhLKzR5TU5wN0RwNEJKOEFPVTB5YnpzVk55NW9JWURWVzJSYXJXaWZNY0cyZ3FQRkhBUnBYdk01dS9iYlNYL05tdjhKSDAzbGZtTW9nYkNpRER3PT0K",
-      "url": "https://github.com/pagecow/chat-oss-releases/releases/download/v1.32.11/ChatOSS.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRSC9rOFJOVXE4T1JoU2crcG8rM2p3elIwOUV6TDVJRzJwdlN3RFMxajB6Y0lEUDJrdGFERkx0Umw3MUViaGszdE1qVzBLTnNEQWxWOFJqeEVxU1VTNE9PTjhtMlNRbHdBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NzQ1MzM0CWZpbGU6Q2hhdE9TUy5hcHAudGFyLmd6ClMrRXNOYXNNOExYQ2FQZUo1SzZ2ZDdkaWM3ZHFaMkFJYkJSSW83S1ZIeVViNmR2ZVF4UmM4YmNrd1BYZ3h0N2szMGd3ZURYdEJQNGhmVFEyK0VReURnPT0K",
+      "url": "https://github.com/pagecow/chat-oss-releases/releases/download/v1.32.12/ChatOSS.app.tar.gz"
     },
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRSC9rOFJOVXE4T1pmTUhMSmZHekc0eXlOdWpDdFdoSGM1R2FFd2ZjWXNPVDBDU0xNaDc2MzdqUysram5jQ3p0SzdsMG5TNElQOGhoejM0VldOREsxRTdkcGFLZG1uNncwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NjgwMTI3CWZpbGU6Q2hhdE9TU18xLjMyLjExX3g2NC1zZXR1cC5leGUKeFNGNHV5ekdleUJuOXpOOVplS2pFdFlkSS9TeGtEN25BSThDNTBRdU1wUDdadmQ1bkRlWVc4eUE0VnF5enp1bEZRUktjbWM5TXlZRmo4Ty82c0QvQ2c9PQo=",
-      "url": "https://github.com/pagecow/chat-oss-releases/releases/download/v1.32.11/ChatOSS_1.32.11_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRSC9rOFJOVXE4T1NYNWpiWmpZQ25xZW9lN0ljVkx3VGZUbEg2TTc3Z2tLUXNLWUYvMkUvc3pTZkFtTnB1eU93bEJzWjBWMG0zRG56UDU0YzRSUExPTytka1ZocWRjMFFVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NzQ4OTI2CWZpbGU6Q2hhdE9TU18xLjMyLjEyX3g2NC1zZXR1cC5leGUKRGdWV2VtQU9RaitqV0ZtdFhSSU4weW04WStkNUtVbFVpbmp4aXplZFZ1c0cwK1NlV1dGbDhhMm9obVJsWHorRnlmQmRER3hHeFY1VXVoTWJFRytNQWc9PQo=",
+      "url": "https://github.com/pagecow/chat-oss-releases/releases/download/v1.32.12/ChatOSS_1.32.12_x64-setup.exe"
     },
     "linux-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRSC9rOFJOVXE4T2ZxUU9VUE1INUg3dUJlVktrSFI5Zno3Zk9MdDd5L3VaK1Fpa0pxQ1gyV2NublMvdHlCd3JZUEVkUHVHUnpaQnhwSjBBWGhRK2taWXlNVWd1T3Q5c3dZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2Njc5OTkwCWZpbGU6Q2hhdE9TU18xLjMyLjExX2FtZDY0LkFwcEltYWdlClpaM0xFdm1QT2dPeGtBL3VKSlpzVCtZV3lBTEZoV3UvNGhWRHIvQ1l3Z2xQRnBKNmtrVWpBT0VmVFhpVTh4aG1SUGVIdHVPelRqYld5cnRSUzNqQkF3PT0K",
-      "url": "https://github.com/pagecow/chat-oss-releases/releases/download/v1.32.11/ChatOSS_1.32.11_amd64.AppImage"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRSC9rOFJOVXE4T1lKRWVRQVZIZndZQWJMZm81RjNFMFlXM0d2cHdTUHpoZ1o4MEczY3NGdWhvcFAwNm91eVd6UTBpTlVPMWE1RjRzVWNOVlRoM1QxbmRJZkRuNnZ0ZGcwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NzQ3ODUwCWZpbGU6Q2hhdE9TU18xLjMyLjEyX2FtZDY0LkFwcEltYWdlCklIVDN2TkwxbDd4UDJaY3l0Rk9vUXlHbngyOG1QVHJSZ0YvRHY1RE85UUg3Z1ViU3JFbWVNMHcwVGFvR3NSZUh5Rjh0Tk9PL1NEbnRPbVRNUGVON0FnPT0K",
+      "url": "https://github.com/pagecow/chat-oss-releases/releases/download/v1.32.12/ChatOSS_1.32.12_amd64.AppImage"
     }
   }
 }
