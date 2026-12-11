@@ -1,23 +1,23 @@
 {
-  "version": "1.34.0",
-  "notes": "Download the installer for your platform below.\n\n**macOS:** download the signed + notarized universal `ChatOSS_<version>_universal.dmg` — one build that runs natively on both Apple Silicon and Intel Macs — built and uploaded from a developer machine with the Apple Developer ID certificate.\n**Windows:** ChatOSS_*_x64-setup.exe\n**Linux:** ChatOSS_*_amd64.AppImage or .deb",
-  "pub_date": "2026-12-10T22:14:23Z",
+  "version": "1.34.1",
+  "notes": "Download the installer for your platform below.\n\n**macOS:** download the signed + notarized universal `ChatOSS_<version>_universal.dmg` — one build that runs natively on both Apple Silicon and Intel Macs — built and uploaded from a developer machine with the Apple Developer ID certificate.\n**Windows:** ChatOSS_*_x64-setup.exe\n**Linux:** ChatOSS_*_amd64.AppImage or .deb\n\n### Fixed\n- **Background work panel no longer squashes its tasks.** When enough background tasks were running or finished to fill the window, each row was compressed (down to a few pixels) to stay inside the card instead of the list scrolling — the rows' content was clipped and no scrollbar ever appeared. Rows now keep their natural height and the list scrolls inside the card, like the sub-agent panel already did.\n",
+  "pub_date": "2026-12-11T12:04:01Z",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRSC9rOFJOVXE4T1YzMHJOTUE3VGVXVnR3QUd4ci90ZVpjUnVxUTJlNTVlSHVaRXd2K3BtcDd2eE9oS09RQWk5R0laeWhaakt4U24wWTI4WVhPVElaTXZ0UlZ5U1IrK0FFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2OTM5MzE2CWZpbGU6Q2hhdE9TUy5hcHAudGFyLmd6CmxLOTBqSy9wZDlJcEdCWXpmcWhPQ29DNWVGMW56VTVPK0JJUjFncnFpRVFSaTFLTVZJRVRNOWlYdUcxclM0TWdaYVhTRkFBanM0dDQ1elpMWS9vdkJRPT0K",
-      "url": "https://github.com/pagecow/chat-oss-releases/releases/download/v1.34.0/ChatOSS.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRSC9rOFJOVXE4T1JTZXhLemNqN2QrSDF5UktXeTZhbUlsYlZET2ZwMWY0RHJjUTEwdzdqcWt4R2FGb2RXZzNWNnhkOVcrelRaWWR6RlRjZ0lZZlc1UnJ4SFpUdmgxc0FnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2OTQ0OTkxCWZpbGU6Q2hhdE9TUy5hcHAudGFyLmd6Ck4wUEdjQjJ3N2pLUCtZaC9vNXI0Si84ZVR4a1dWWHBxaThTWXg4Y1FwVWhQcDQrbk9BSkZERGFOQXJhQmxxNEpIRkI5Y1BhUUZwc2pFTTNMWjRiaUR3PT0K",
+      "url": "https://github.com/pagecow/chat-oss-releases/releases/download/v1.34.1/ChatOSS.app.tar.gz"
     },
     "darwin-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRSC9rOFJOVXE4T1YzMHJOTUE3VGVXVnR3QUd4ci90ZVpjUnVxUTJlNTVlSHVaRXd2K3BtcDd2eE9oS09RQWk5R0laeWhaakt4U24wWTI4WVhPVElaTXZ0UlZ5U1IrK0FFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2OTM5MzE2CWZpbGU6Q2hhdE9TUy5hcHAudGFyLmd6CmxLOTBqSy9wZDlJcEdCWXpmcWhPQ29DNWVGMW56VTVPK0JJUjFncnFpRVFSaTFLTVZJRVRNOWlYdUcxclM0TWdaYVhTRkFBanM0dDQ1elpMWS9vdkJRPT0K",
-      "url": "https://github.com/pagecow/chat-oss-releases/releases/download/v1.34.0/ChatOSS.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRSC9rOFJOVXE4T1JTZXhLemNqN2QrSDF5UktXeTZhbUlsYlZET2ZwMWY0RHJjUTEwdzdqcWt4R2FGb2RXZzNWNnhkOVcrelRaWWR6RlRjZ0lZZlc1UnJ4SFpUdmgxc0FnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2OTQ0OTkxCWZpbGU6Q2hhdE9TUy5hcHAudGFyLmd6Ck4wUEdjQjJ3N2pLUCtZaC9vNXI0Si84ZVR4a1dWWHBxaThTWXg4Y1FwVWhQcDQrbk9BSkZERGFOQXJhQmxxNEpIRkI5Y1BhUUZwc2pFTTNMWjRiaUR3PT0K",
+      "url": "https://github.com/pagecow/chat-oss-releases/releases/download/v1.34.1/ChatOSS.app.tar.gz"
     },
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRSC9rOFJOVXE4T1hlaTJiVWlYNWVEczNTQUVtelV2M09rbUFjSjRHdHViUUg2WXhuYlFNaSs2KzVzN2ZkUDZ3T0w2YjNFTGpibW5iWE9ZZUphNHVhUmRWblkzSXFWRGdFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2OTQwNzI1CWZpbGU6Q2hhdE9TU18xLjM0LjBfeDY0LXNldHVwLmV4ZQp5V1d5VmZCY3VNL2l3UHNxUW82amtPczdDZytqMUtzMktWd1FXYUJuTzBjZXdPdkxoeVZEenYrVmJzRU5ZSG9BeHlzcW51ZCtVQUloVHlHUkJJUmdDUT09Cg==",
-      "url": "https://github.com/pagecow/chat-oss-releases/releases/download/v1.34.0/ChatOSS_1.34.0_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRSC9rOFJOVXE4T1c4d3E2SXJ4M1A2MUdnZlFoWTJHa3NjRk5QNHVvSTBrMHFYcVpGN0RFSDRaemYyWko4d3IxdStNaXcxWkYvVmZKVnFVVEhVbFlNZGtVcytCbW16b1FZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2OTQzNzM0CWZpbGU6Q2hhdE9TU18xLjM0LjFfeDY0LXNldHVwLmV4ZQovS2RtZTMyTlRIenc3TnRRRll0VGdQUnp5RGRUY3JLZVkzRjIybGlNMWszNWNTTmhNNTlMdGVPZGxTY011S3ZCaGRwZGttL2NOanRRaVkwcEI2TnlBdz09Cg==",
+      "url": "https://github.com/pagecow/chat-oss-releases/releases/download/v1.34.1/ChatOSS_1.34.1_x64-setup.exe"
     },
     "linux-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRSC9rOFJOVXE4T1lIWmlnajZHMTdVV0N0emQ4ZVFXV2VseVNuYk96N3Uza0hGbVZpRVJhV0hXZSs3cWl3TnkramhPcDlUdFc3Mjh2a3AvUzV0Wi9xK0tXQUV2L2ZRSWc4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2OTQwNDM2CWZpbGU6Q2hhdE9TU18xLjM0LjBfYW1kNjQuQXBwSW1hZ2UKZHdrYWhzd0oyS2dRb21xaFNFY0pGai8wYmFrWEppTkJBNDExK1JJZGw5VUVqeG0xYTAwUXFKaTkxcmFRckVzMHJNeHU2M1d1UURMc1dLTkNEQkhRQXc9PQo=",
-      "url": "https://github.com/pagecow/chat-oss-releases/releases/download/v1.34.0/ChatOSS_1.34.0_amd64.AppImage"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRSC9rOFJOVXE4T1V0K0p6aS9iZ3gyQk9PY3NrbEt3NFBQcWZiclZxTmRmaGQ5dFBuQ2JadmJSelhqeVovMmJmU1NhR2pTN1JJSHVIOVYxdkVWOEgvU0REUU5uekdzVUFVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2OTQzNzQ0CWZpbGU6Q2hhdE9TU18xLjM0LjFfYW1kNjQuQXBwSW1hZ2UKZzNMR3JGY3pkRythQVo1ZG5UUkM0bEt5RWVDbGsvV2hTYnp2RVlOUTdZZnFoT2NrdjZCbWFRRFdOeXZrazEvNHE2a3ZqdVRtOTlNclo2ZlYwWTlvQVE9PQo=",
+      "url": "https://github.com/pagecow/chat-oss-releases/releases/download/v1.34.1/ChatOSS_1.34.1_amd64.AppImage"
     }
   }
 }
