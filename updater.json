@@ -1,23 +1,23 @@
 {
-  "version": "1.37.0",
-  "notes": "Download the installer for your platform below.\n\n**macOS:** download the signed + notarized universal `ChatOSS_<version>_universal.dmg` — one build that runs natively on both Apple Silicon and Intel Macs — built and uploaded from a developer machine with the Apple Developer ID certificate.\n**Windows:** ChatOSS_*_x64-setup.exe\n**Linux:** ChatOSS_*_amd64.AppImage or .deb",
-  "pub_date": "2026-12-16T12:49:29Z",
+  "version": "1.38.0",
+  "notes": "What's new in v1.38.0\n\nChatOSS is now open source (MIT): https://github.com/pagecow/chat-oss\n\n- Ollama Cloud models are free. The \":cloud\" models in the model picker just work, with no ChatOSS account and no plan. They run through the Ollama app you are already signed into, or an Ollama API key.\n- Bring-your-own API keys are free. Settings > API Keys is open to everyone.\n- The BYOK plan is retired, because everything it unlocked is now part of the free app. Existing BYOK holders are treated as Free and keep using their keys.\n- ChatOSS Cloud (hosted models through OpenRouter) is unchanged and remains the optional paid plan.\n\nDownload the installer for your platform below.\n\n**macOS:** download the signed + notarized universal `ChatOSS_<version>_universal.dmg` — one build that runs natively on both Apple Silicon and Intel Macs — built and uploaded from a developer machine with the Apple Developer ID certificate.\n**Windows:** ChatOSS_*_x64-setup.exe\n**Linux:** ChatOSS_*_amd64.AppImage or .deb\n",
+  "pub_date": "2026-12-16T15:28:23Z",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRSC9rOFJOVXE4T2NLZXp3S1g4bEsweVNlNElRR08rb0RXeW14Q0NydEhqbi9UWkVCZXcvb2gvcDNYMEttSmZNVXZ2cnNSVUlSR0R1T3pEU20vVmdKTmVPUUxHVXdBZHdFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NDI1MjU3CWZpbGU6Q2hhdE9TUy5hcHAudGFyLmd6CnFKL21hemFGczRuRmZIaHVLUUFZVkZQWFpQWlFBN3pxOXZuSFkrZWI1eG5HODlMYkRqRjRJUk9tZklVaUplQlRlUDgvV3YwYVl5MUtHUVRmbEdqaUN3PT0K",
-      "url": "https://github.com/pagecow/chat-oss-releases/releases/download/v1.37.0/ChatOSS.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRSC9rOFJOVXE4T1ZFS01pOGFwK29kaWwybytvb2xUalZMd1RWVFBzMXhvQXBiSytwbCs3VjRBTFJLTnpicW9QaG1QUlc1MGNPMFg2c1pmOFAzazAvL0x5YnVTazU3dEFvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NDM0MjA4CWZpbGU6Q2hhdE9TUy5hcHAudGFyLmd6CmJ0Y1h1M3ZMT292MGdsSko3SVpBYm5TaXJTM3JwNHA5VWEvajY2VXBGdk9sWC9lZlV4alNsc1lteXFsbDFpd2o1SnJncFEwbEcreVhGQnJFcnR4Z0RRPT0K",
+      "url": "https://github.com/pagecow/chat-oss-releases/releases/download/v1.38.0/ChatOSS.app.tar.gz"
     },
     "darwin-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRSC9rOFJOVXE4T2NLZXp3S1g4bEsweVNlNElRR08rb0RXeW14Q0NydEhqbi9UWkVCZXcvb2gvcDNYMEttSmZNVXZ2cnNSVUlSR0R1T3pEU20vVmdKTmVPUUxHVXdBZHdFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NDI1MjU3CWZpbGU6Q2hhdE9TUy5hcHAudGFyLmd6CnFKL21hemFGczRuRmZIaHVLUUFZVkZQWFpQWlFBN3pxOXZuSFkrZWI1eG5HODlMYkRqRjRJUk9tZklVaUplQlRlUDgvV3YwYVl5MUtHUVRmbEdqaUN3PT0K",
-      "url": "https://github.com/pagecow/chat-oss-releases/releases/download/v1.37.0/ChatOSS.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRSC9rOFJOVXE4T1ZFS01pOGFwK29kaWwybytvb2xUalZMd1RWVFBzMXhvQXBiSytwbCs3VjRBTFJLTnpicW9QaG1QUlc1MGNPMFg2c1pmOFAzazAvL0x5YnVTazU3dEFvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NDM0MjA4CWZpbGU6Q2hhdE9TUy5hcHAudGFyLmd6CmJ0Y1h1M3ZMT292MGdsSko3SVpBYm5TaXJTM3JwNHA5VWEvajY2VXBGdk9sWC9lZlV4alNsc1lteXFsbDFpd2o1SnJncFEwbEcreVhGQnJFcnR4Z0RRPT0K",
+      "url": "https://github.com/pagecow/chat-oss-releases/releases/download/v1.38.0/ChatOSS.app.tar.gz"
     },
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRSC9rOFJOVXE4T1dncFZjdnRqazFYZDNJcS85NmV6VFZXelhMVUI5VmxDTzVQd25WR2pHQ2VZREgyUUU2M0lsTkVRemxkeTZoSXBKMlYyNXhmODFMZnlKbVk3ZGI4QWc0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NDI0Nzc1CWZpbGU6Q2hhdE9TU18xLjM3LjBfeDY0LXNldHVwLmV4ZQpjM1ZlZVYyVHI2c0V6M3lCdDVXK1hRUVpCdFlaUWx3c0FkWis5MzdkK2tjVnNhNFBKeFlGbGVkV2NDNE9Ua29FZU5YanFlSmlGdWpFZkh1MDg1QWVEZz09Cg==",
-      "url": "https://github.com/pagecow/chat-oss-releases/releases/download/v1.37.0/ChatOSS_1.37.0_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRSC9rOFJOVXE4T1lrTEpaMW5nQWZaMTh3VDJtdkhIR0lmUncxZEFOM0FYRWhRZE5kWGw5RlY3aXhZakxFeWVqVkVxelNpNWo5ZEtrS2J4V0FXaTBYNi8vd1ZxQ3BiTFFnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NDM0NTcxCWZpbGU6Q2hhdE9TU18xLjM4LjBfeDY0LXNldHVwLmV4ZQpDK1drOUFPbTBtM3B4MURXUVpHME9QdTdKTWpCN2o1dm9NT3NaR1hJNlcxaldPTWZna0VZd0Q1VXkySmUyQUR5cW4zZW93Y09ZazB0TzNlQWhyL1VBdz09Cg==",
+      "url": "https://github.com/pagecow/chat-oss-releases/releases/download/v1.38.0/ChatOSS_1.38.0_x64-setup.exe"
     },
     "linux-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRSC9rOFJOVXE4T1JYK0s5OXo3WGgzQ0IxZ0hJNjYxc1Qra3ZacjRUOU5lUnZXSEthWTBjYVpNaVplaXhyZUZrODJuSDNlV1k4SnJ2VEVSSm5Ua0VrdSt1eEJhcHlFbGdNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NDI0NDgxCWZpbGU6Q2hhdE9TU18xLjM3LjBfYW1kNjQuQXBwSW1hZ2UKTTg3TjlNbktwS2JQWXZlTW1PSUhOWnJ4YmFjYUJIVXRKbHlEam9BbmRyTmZSSytGcjRTWjhmN2ZONWdibGd5c0Fhcnd6WWZqaEUyRVVaL0NKbTlzREE9PQo=",
-      "url": "https://github.com/pagecow/chat-oss-releases/releases/download/v1.37.0/ChatOSS_1.37.0_amd64.AppImage"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRSC9rOFJOVXE4T1dPTnZyVUJsNXpMRkJJVXBLc0o3Tk5NM0xOYzNnV1hac3JmR1UxNVdWSUo1NDE1clZTSlBsQ0UxUnIzS3p6bVhBQTFQOXlVQzZCM3l5QmY3UDUzdVFZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NDM0NjcyCWZpbGU6Q2hhdE9TU18xLjM4LjBfYW1kNjQuQXBwSW1hZ2UKQXRtM2xtRjlXbU5GT1RaaVRMZ0pkS0Y2ZXF3RFRWN2VvNU8zaGlseVdlVG5jVUVpL3NGQTM1dHpXNGttTTRsR0ZRMXVxa1UzV2ZBYkJCd1E4M0xqQ1E9PQo=",
+      "url": "https://github.com/pagecow/chat-oss-releases/releases/download/v1.38.0/ChatOSS_1.38.0_amd64.AppImage"
     }
   }
 }
